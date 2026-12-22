@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hey, I'm Daniel :) 
+
+Get to know me more at my [portfolio](https://www.danielxing.dev/)
+
+Reach out! [LinkedIn](https://www.linkedin.com/in/dxing01/) | dxing01@ucla.edu
 
 <!--
 **dxx-912/dxx-912** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
